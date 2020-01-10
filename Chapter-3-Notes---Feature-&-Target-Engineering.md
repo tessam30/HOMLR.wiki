@@ -45,4 +45,4 @@ Typical steps
 5) dimension reduction on numeric features
 6) one-hot or dummy encode categorical features
 
-__Date Leakage__: information from outside the training data set is used to create the model.
+__Date Leakage__: information from outside the training data set is used to create the model. Feature engineering should be done in isolation of each resampling iteration.
