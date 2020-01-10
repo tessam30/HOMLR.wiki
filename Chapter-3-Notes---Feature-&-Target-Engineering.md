@@ -46,3 +46,9 @@ Typical steps
 6) one-hot or dummy encode categorical features
 
 __Date Leakage__: information from outside the training data set is used to create the model. Feature engineering should be done in isolation of each resampling iteration.
+
+#### Main steps
+1. recipe: where you define your feature engineering steps to create your blueprint.
+2. prepare: estimate feature engineering parameters based on training data.
+3. bake: apply the blueprint to new data.
+
